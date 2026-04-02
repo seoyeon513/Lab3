@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="ko">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>실전 반응형 레이아웃 실습</title>
+
     <style>
+        /* 모든 요소의 기본 여백 제거 + 박스 크기 계산 통일 */
         * {
             margin: 0;
             padding: 0;
@@ -27,6 +28,7 @@
             list-style: none;
         }
 
+        /* 상단 내비게이션 바: Flex로 좌우 배치, sticky로 스크롤 시 상단 고정 */
         .navbar {
             display: flex;
             justify-content: space-between;
@@ -39,32 +41,36 @@
             z-index: 1000;
         }
 
+        /* PC 화면에서는 메뉴 링크를 가로로 배치 */
         .nav-links {
             display: flex;
             gap: 20px;
         }
 
+        /* 모바일 화면 전까지 햄버거 메뉴는 숨김 */
         .menu-toggle {
             display: none;
             font-size: 1.5rem;
             cursor: pointer;
         }
 
+        /* 전체 본문 레이아웃: Grid를 사용한 3단 구조 */
         .container {
             display: grid;
             grid-template-columns: 200px 1fr 200px;
-
             gap: 20px;
             padding: 20px 5%;
             min-height: 80vh;
         }
 
+        /* 사이드바 기본 디자인 */
         aside {
             background: #dfe6e9;
             padding: 20px;
             border-radius: 8px;
         }
 
+        /* 메인 콘텐츠 박스 */
         main {
             background: white;
             padding: 20px;
@@ -72,14 +78,15 @@
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
         }
 
+        /* 카드 목록: 자동 열 개수 조절 */
         .card-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-
             gap: 20px;
             margin-top: 20px;
         }
 
+        /* 카드 기본 디자인 */
         .card {
             background: #fff;
             border: 1px solid #ddd;
@@ -88,10 +95,12 @@
             transition: transform 0.3s ease;
         }
 
+        /* 카드에 마우스를 올리면 위로 살짝 이동 */
         .card:hover {
             transform: translateY(-10px);
         }
 
+        /* 카드 이미지 영역 */
         .card-img {
             width: 100%;
             height: 150px;
@@ -108,6 +117,7 @@
             font-weight: bold;
         }
 
+        /* 긴 설명은 2줄까지만 보여주고 잘라냄 */
         .card-desc {
             font-size: 0.9rem;
             color: #666;
@@ -117,34 +127,42 @@
             overflow: hidden;
         }
 
+        /* 화면이 1024px 이하이면 2단 레이아웃으로 변경 */
         @media (max-width: 1024px) {
             .container {
                 grid-template-columns: 200px 1fr;
             }
 
+            /* 오른쪽 사이드바를 아래 줄로 내려서 두 칸 차지 */
             .right-sidebar {
                 grid-column: span 2;
             }
         }
 
+        /* 화면이 768px 이하이면 1단 레이아웃으로 변경 */
         @media (max-width: 768px) {
+            /* 상단 메뉴 링크 숨기기 */
             .nav-links {
                 display: none;
             }
 
+            /* 햄버거 메뉴 표시 */
             .menu-toggle {
                 display: block;
             }
 
+            /* 본문을 1열로 배치 */
             .container {
                 grid-template-columns: 1fr;
             }
 
+            /* 사이드바를 아래로 보내기 */
             .left-sidebar,
             .right-sidebar {
                 order: 2;
             }
 
+            /* 메인 콘텐츠를 가장 먼저 보이게 설정 */
             main {
                 order: 1;
             }
@@ -153,18 +171,22 @@
 </head>
 
 <body>
-
+    <!-- 상단 내비게이션 영역 -->
     <nav class="navbar">
         <div class="logo">MyResponsiveWeb</div>
+
         <ul class="nav-links">
             <li><a href="#">Home</a></li>
             <li><a href="#">About</a></li>
             <li><a href="#">Contact</a></li>
         </ul>
+
         <div class="menu-toggle">☰</div>
     </nav>
 
+    <!-- 전체 본문 영역 -->
     <div class="container">
+        <!-- 왼쪽 사이드바 -->
         <aside class="left-sidebar">
             <h3>카테고리</h3>
             <ul>
@@ -173,6 +195,7 @@
             </ul>
         </aside>
 
+        <!-- 메인 콘텐츠 -->
         <main>
             <h2>최신 포스트</h2>
 
@@ -181,26 +204,35 @@
                     <div class="card-img"></div>
                     <div class="card-content">
                         <div class="card-title">프로젝트 01</div>
-                        <p class="card-desc">이곳은 프로젝트의 상세 설명이 들어가는 부분입니다. 내용이 길어지면 자동으로 말줄임표 처리가 됩니다.</p>
+                        <p class="card-desc">
+                            이곳은 프로젝트의 상세 설명이 들어가는 부분입니다. 내용이 길어지면 자동으로 말줄임표 처리가 됩니다.
+                        </p>
                     </div>
                 </article>
+
                 <article class="card">
                     <div class="card-img"></div>
                     <div class="card-content">
                         <div class="card-title">프로젝트 02</div>
-                        <p class="card-desc">반응형 웹 디자인의 기초인 Flex와 Grid를 활용하여 멋진 결과물을 만들어 보세요.</p>
+                        <p class="card-desc">
+                            반응형 웹 디자인의 기초인 Flex와 Grid를 활용하여 멋진 결과물을 만들어 보세요.
+                        </p>
                     </div>
                 </article>
+
                 <article class="card">
                     <div class="card-img"></div>
                     <div class="card-content">
                         <div class="card-title">프로젝트 03</div>
-                        <p class="card-desc">CSS 미디어 쿼리를 사용하면 기기에 최적화된 화면을 제공할 수 있습니다.</p>
+                        <p class="card-desc">
+                            CSS 미디어 쿼리를 사용하면 기기에 최적화된 화면을 제공할 수 있습니다.
+                        </p>
                     </div>
                 </article>
             </div>
         </main>
 
+        <!-- 오른쪽 사이드바 -->
         <aside class="right-sidebar">
             <h3>광고/공지</h3>
             <p>오늘의 새로운 소식을 확인하세요!</p>
@@ -208,8 +240,7 @@
     </div>
 
     <script>
-
+        /* 현재 예제에서는 햄버거 메뉴 클릭 기능은 구현하지 않음 */
     </script>
 </body>
-
 </html>
