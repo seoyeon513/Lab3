@@ -4,6 +4,14 @@
 
 HTML과 CSS를 이용하여 웹 페이지의 레이아웃, 탐색 메뉴, 폼 및 반응형 화면 구성의 기초를 실습한 저장소입니다.
 
+## Live demo (GitHub Pages)
+
+- [실습 안내 페이지](https://seoyeon513.github.io/Lab3/)
+- [Lab 3-1 — 웹페이지 레이아웃](https://seoyeon513.github.io/Lab3/lab03_1.html)
+- [Lab 3-2 — 반응형 레이아웃](https://seoyeon513.github.io/Lab3/lab03_2.html)
+
+GitHub Pages에서 정적 페이지로 제공하며, 안내용 index.html은 기존 실습을 연결하기 위해 AI의 도움으로 추가했습니다.
+
 ## Exercises
 
 | File | Description |
