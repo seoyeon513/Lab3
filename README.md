@@ -1,38 +1,21 @@
-# HTML & CSS Layout Practice
+# Lab 03 · HTML & CSS 레이아웃
 
-**웹시스템설계 Lab 3 · 2026년 1학기 수업 실습**
+웹시스템설계 수업에서 사용한 머그 사진 세 장으로 상점과 사진 포트폴리오를 구성했습니다.
 
-HTML과 CSS를 이용하여 웹 페이지의 레이아웃, 탐색 메뉴, 폼 및 반응형 화면 구성의 기초를 실습한 저장소입니다.
+[실습 홈](https://seoyeon513.github.io/Lab3/) · [실행 화면과 CSS 분석 보고서](Lab03-report.pdf)
 
-## Live demo (GitHub Pages)
+## 01　[Mug Club](https://seoyeon513.github.io/Lab3/lab03_1.html)
 
-- [실습 안내 페이지](https://seoyeon513.github.io/Lab3/)
-- [Lab 3-1 — 웹페이지 레이아웃](https://seoyeon513.github.io/Lab3/lab03_1.html)
-- [Lab 3-2 — 반응형 레이아웃](https://seoyeon513.github.io/Lab3/lab03_2.html)
+[HTML](lab03_1.html)과 [외부 CSS](lab03_1.css)를 연결해 로그인 폼, 상품 목록, 상점 안내를 배치했습니다. 메뉴를 펼쳐 상품으로 바로 이동할 수 있습니다. 로그인과 회원가입은 화면 예시로만 제공하며 정보를 전송하지 않습니다.
 
-GitHub Pages에서 정적 페이지로 제공하며, 안내용 index.html은 기존 실습을 연결하기 위해 AI의 도움으로 추가했습니다.
+## 02　[Three Mugs](https://seoyeon513.github.io/Lab3/lab03_2.html)
 
-## Exercises
+[수업 예제](lab03_2.html)를 바탕으로 사진 카드를 배치했습니다. 전체 화면은 1,024px 이하에서 2단, 768px 이하에서 1단으로 전환됩니다. 카드 수는 본문에 남은 공간에 따라 달라집니다.
 
-| File | Description |
-|---|---|
-| [lab03_1.html](lab03_1.html) | 쇼핑몰 형태의 페이지 구조, 메뉴, 로그인 폼, 상품 이미지 |
-| [lab03_1.css](lab03_1.css) | 외부 스타일시트, 배치, 색상, 여백 및 폼 스타일링 |
-| [lab03_2.html](lab03_2.html) | 반응형 페이지 레이아웃과 카테고리, 콘텐츠 카드 구성 |
+모바일에서도 오른쪽 영역이 두 칸을 차지하던 문제를 해결하기 위해 1단 구간에서 grid-column을 auto로 되돌렸습니다. 간단한 JavaScript로 메뉴 열기와 닫기를 추가했습니다.
 
-## Skills practiced
+## 실행 방법
 
-- HTML 문서 구조와 시맨틱 요소
-- 외부 및 내부 CSS 스타일 적용
-- 레이아웃, 이미지, 내비게이션과 폼 구성
-- 화면 크기에 따른 반응형 레이아웃 실습
+저장소를 내려받아 같은 폴더에 HTML, CSS, 사진 파일을 둔 상태에서 [index.html](index.html)을 엽니다. 별도의 서버나 패키지는 필요하지 않습니다.
 
-## Run locally
-
-저장소를 내려받은 후 브라우저에서 lab03_1.html 또는 lab03_2.html을 열어 확인할 수 있습니다.
-
-## Scope
-
-수업용 예제 및 실습을 보존한 정적 페이지입니다. 실제 로그인과 결제, 서버 연동은 구현하지 않았으며, 두 번째 예제의 햄버거 메뉴 클릭 기능도 미구현 상태입니다. 수업 자료와 이미지의 출처·권리는 원 저작자에게 있습니다.
-
-> 기존 수업 실습 코드를 보존하고, 확인한 파일에 근거하여 AI의 도움으로 README를 정리했습니다.
+수업 실습 이후 AI의 도움으로 코드와 디자인을 수정하고 실행 화면과 분석을 정리한 포트폴리오 버전입니다. 수업 자료와 사진의 권리는 원저작자에게 있습니다.

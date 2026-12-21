@@ -1,139 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="utf-8">
-    <title>HTML + CSS 실습 5</title>
-    <link rel="stylesheet" href="lab05.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mug Club · Lab 3</title>
+  <link rel="stylesheet" href="lab03_1.css">
 </head>
-<body>
-
-    <div id="wrap">
-        <header id="top_header">
-            <hgroup id="title">
-                <h1>큰 제목 작성하기</h1>
-                <p>이 웹 페이지 소 제목 작성하기</p>
-            </hgroup>
-
-            <nav id="top_menu">
-                <ul id="navi">
-                    <li>
-                        <a href="#">Menu 1</a>
-                        <ul>
-                            <li><a href="#">Sub Menu1-1</a></li>
-                            <li><a href="#">Sub Menu1-2</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a href="#">Menu 2</a>
-                        <ul>
-                            <li><a href="#">Sub Menu 2-1</a></li>
-                            <li><a href="#">Sub Menu 2-2</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="#">Menu 3</a></li>
-                    <li><a href="#">Menu 4</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <main id="content">
-            <aside id="login">
-                <form>
-                    <label for="user">아이디</label>
-                    <input type="text" id="user" size="15">
-
-                    <label for="pass">비밀번호</label>
-                    <input type="password" id="pass" size="15">
-
-                    <div class="btn_group">
-                        <input type="submit" value="로그인">
-                        <input type="button" value="회원가입">
-                    </div>
-                </form>
-            </aside>
-
-            <section id="post">
-                <article>
-                    <div class="card">
-                        <header>
-                            <h3>Sub Title 1</h3>
-                        </header>
-                        <figure>
-                            <img src="cup-1.jpg" alt="컵 이미지 1">
-                        </figure>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-                            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt
-                            in culpa qui officia deserunt mollit anim id est laborum.
-                        </p>
-                    </div>
-                </article>
-
-                <article>
-                    <div class="card">
-                        <header>
-                            <h3>Sub Title 2</h3>
-                        </header>
-                        <figure>
-                            <img src="cup-2.jpg" alt="컵 이미지 2">
-                        </figure>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-                            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt
-                            in culpa qui officia deserunt mollit anim id est laborum.
-                        </p>
-                    </div>
-                </article>
-
-                <article>
-                    <div class="card">
-                        <header>
-                            <h3>Sub Title 3</h3>
-                        </header>
-                        <figure>
-                            <img src="cup-3.jpg" alt="컵 이미지 3">
-                        </figure>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
-                            esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt
-                            in culpa qui officia deserunt mollit anim id est laborum.
-                        </p>
-                    </div>
-                </article>
-            </section>
-
-            <aside id="ad">
-                <article>
-                    <p>숙명여자대학교</p>
-                    <p><img src="sm_logo.png" width="170" alt="숙명여대 로고"></p>
-                    <p>컴퓨터과학과<br>웹시스템설계</p>
-                </article>
-
-                <article>
-                    <p>ABC 쇼핑몰</p>
-                    <p><img src="http://placehold.it/170x60" alt="광고 이미지"></p>
-                    <p>10% 할인 이벤트<br>무료 배송</p>
-                </article>
-            </aside>
-        </main>
-
-        <footer>
-            <nav id="foot">
-                <ul>
-                    <li><a href="#">회사 소개</a></li>
-                    <li><a href="#">대표이사 인사말</a></li>
-                    <li><a href="#">오시는 길</a></li>
-                    <li><a href="#">광고주를 모집합니다.</a></li>
-                </ul>
-            </nav>
-        </footer>
-    </div>
-
+<body id="top">
+<header>
+  <div><h1>Mug Club<span>.</span></h1><p>일상의 컵을 기록하는 작은 상점</p></div>
+  <nav aria-label="주 메뉴">
+    <details><summary>머그 컬렉션</summary>
+      <div><a href="#stripe">줄무늬 머그</a><a href="#heart">하트 머그</a><a href="#dot">도트 머그</a></div>
+    </details>
+    <details><summary>이용 안내</summary>
+      <div><a href="#account">회원 메뉴</a><a href="#notice">상점 안내</a></div>
+    </details>
+    <a href="lab03_2.html">포트폴리오</a><a href="index.html">실습 홈</a>
+  </nav>
+</header>
+<main>
+  <aside id="account">
+    <b>MEMBERS</b>
+    <h2>회원 로그인</h2>
+    <form>
+      <label for="user">아이디</label><input id="user" value="guest" readonly>
+      <label for="pass">비밀번호</label><input id="pass" type="password" value="sample" readonly>
+      <button type="button" disabled>로그인</button><button type="button" disabled>회원가입</button>
+    </form>
+    <p>화면 실습용 예시입니다. 회원 정보는 입력하거나 전송할 수 없습니다.</p>
+  </aside>
+  <section aria-label="머그 컬렉션">
+    <article id="stripe">
+      <img src="cup-1.jpg" alt="여러 색의 가로 줄무늬가 있는 머그" width="250" height="166">
+      <div><b>NO. 01 &nbsp; / &nbsp; STRIPE</b>
+        <h2>줄무늬 머그</h2><p>창가에 컵을 두면 손잡이 사이로 빛이 들어온다. 빨강부터 초록까지 겹겹이 쌓인 띠가 나무 테이블 위에도 엷은 색을 남긴다.</p>
+      </div>
+    </article>
+    <article id="heart">
+      <img src="cup-2.jpg" alt="쿠키 옆에 놓인 크림색 하트 머그" width="250" height="166">
+      <div><b>NO. 02 &nbsp; / &nbsp; HEART</b>
+        <h2>하트 머그</h2><p>컵 옆면에 연필로 그은 듯한 하트가 있다. 쿠키를 하나씩 집어 먹다가 손잡이를 돌리면 가느다란 선이 다시 눈에 들어온다.</p>
+      </div>
+    </article>
+    <article id="dot">
+      <img src="cup-3.jpg" alt="검은 물방울무늬가 있는 빨간 머그" width="250" height="166">
+      <div><b>NO. 03 &nbsp; / &nbsp; DOT</b>
+        <h2>도트 머그</h2><p>멀리서도 빨간 몸체와 검은 점이 또렷하다. 해가 기울수록 테이블에 길게 드리워지는 손잡이 그림자가 점들과 나란히 놓인다.</p>
+      </div>
+    </article>
+  </section>
+  <aside id="notice">
+    <article><b>SHOP GUIDE</b><h2>상점 안내</h2><p>세 가지 패턴의 머그를 소개하는 가상 상점입니다. 주문과 결제는 제공하지 않습니다.</p></article>
+    <article><b>PHOTO DIARY</b><h2>사진 노트</h2><p>같은 컵도 어느 자리에 놓느냐에 따라 다르게 보입니다.</p><a href="lab03_2.html#photos">사진 보러 가기 ↗</a></article>
+  </aside>
+</main>
+<footer><a href="#top">맨 위로 ↑</a><a href="index.html">실습 목록</a><a href="lab03_2.html">실습 02 →</a></footer>
+<script>
+  // 메뉴는 키보드와 터치로도 열 수 있다.
+  const menus = document.querySelectorAll('details');
+  function closeOthers(target) {
+    menus.forEach(menu => { if (!menu.contains(target)) menu.open = false; });
+  }
+  document.addEventListener('click', e => closeOthers(e.target.closest('summary')));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeOthers(null); });
+  document.addEventListener('focusin', e => closeOthers(e.target));
+</script>
 </body>
 </html>

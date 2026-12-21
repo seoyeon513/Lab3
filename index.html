@@ -1,21 +1,30 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lab 3 | HTML &amp; CSS 실습</title>
-  <style>
-    *{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#202124;background:#f6f7f9;line-height:1.6}main{max-width:850px;margin:0 auto;padding:72px 24px}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 12px}header p{color:#5c626b;margin:0 0 36px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:#fff;border:1px solid #dce0e5;border-radius:12px;padding:24px;display:flex;flex-direction:column}h2{font-size:1.2rem;margin:0 0 10px}.card p{color:#5c626b;margin:0 0 24px;flex:1}.card a{display:inline-block;background:#263b68;color:white;text-decoration:none;border-radius:7px;padding:10px 14px;width:fit-content}.card a:hover{background:#172748}a:focus-visible{outline:3px solid #648bd4;outline-offset:3px}footer{margin-top:32px;font-size:.85rem;color:#5c626b}footer a{color:#263b68}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 03 · 웹시스템설계</title>
+<style>
+* { box-sizing:border-box }
+body { margin:8vh auto; width:min(950px,88%); color:#18362f; background:#faf8f2; font:16px/1.7 Arial,sans-serif; word-break:keep-all }
+small { letter-spacing:2px; font-weight:bold }
+h1 { font: bold clamp(42px,7vw,80px)/1 Georgia,serif; margin:22px 0 }
+main { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:42px 0 }
+a { color:inherit; text-underline-offset:5px }
+main a { background:#133f34; color:white; padding:30px; border-radius:10px; text-decoration:none }
+main a+a { background:#192e55 }
+main a:hover h2 { text-decoration:underline }
+h2 { font: bold 34px Georgia,serif; margin:30px 0 12px }
+footer { border-top:1px solid #b0c3b9; padding-top:18px; display:flex; gap:24px; flex-wrap:wrap }
+@media(max-width:660px) { main { grid-template-columns:1fr } }
+</style>
 </head>
 <body>
+<header><small>WEB SYSTEMS DESIGN　/　LAB 03</small>
+<h1>HTML &amp; CSS</h1>같은 머그 사진 세 장을 상점과 포트폴리오에 다르게 배치해 봤습니다.</header>
 <main>
-  <header><h1>HTML &amp; CSS 실습</h1><p>웹시스템설계 Lab 3 · 2026년 1학기</p></header>
-  <div class="grid">
-    <section class="card"><h2>Lab 3-1 · 웹페이지 레이아웃</h2><p>쇼핑몰 형태의 화면, 내비게이션, 로그인 폼 및 상품 이미지 배치.</p><a href="lab03_1.html">실습 페이지 열기</a></section>
-    <section class="card"><h2>Lab 3-2 · 반응형 레이아웃</h2><p>화면 크기에 따른 레이아웃과 콘텐츠 카드 구성 실습.</p><a href="lab03_2.html">실습 페이지 열기</a></section>
-  </div>
-  <footer>정적 학습 예제입니다. 실제 로그인 정보를 입력하지 마세요. <a href="https://github.com/seoyeon513/Lab3">소스 코드 보기</a><br>이 안내 페이지는 기존 실습 파일을 연결하기 위해 AI의 도움으로 추가했습니다.</footer>
+<a href="lab03_1.html"><small>01　/　STORE</small><h2>Mug Club ↗</h2>드롭다운 메뉴와 로그인 폼, 상품 소개를 배치한 가상 상점입니다.</a>
+<a href="lab03_2.html"><small>02　/　PORTFOLIO</small><h2>Three Mugs ↗</h2>화면 너비에 따라 본문과 사진 카드의 열 수가 달라집니다.</a>
 </main>
-</body>
-</html>
+<footer><a href="Lab03-report.pdf">실행 화면과 분석 보고서 (PDF)</a><a href="https://github.com/seoyeon513/Lab3">GitHub ↗</a></footer>
+</body></html>
